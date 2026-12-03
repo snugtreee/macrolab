@@ -1,7 +1,7 @@
 {
-  "versao": "1.1",
-  "novidades": "Sem chave da Riot: o app conecta pelo servidor do MacroLab. Build para o confronto (seu campeão x oponente), busca mais rápida, gráfico do elo, varredura só de Summoner's Rift.",
+  "versao": "1.2",
+  "novidades": "Builds etapa por etapa (runas, itens iniciais, 1º/2º/3º item, bota e habilidades), banco de partidas compartilhado entre todos, itens contra o time inimigo, barra de progresso na busca. Primeiro uso: rota e pool pela rota que você mais joga (refaça a pool em Configurar se ela veio estranha).",
   "link": "https://github.com/snugtreee/macrolab/releases/latest",
-  "exe": "https://github.com/snugtreee/macrolab/releases/download/v1.1/MacroLab.exe",
-  "sha256": "27bfa59abc58bbde1cd5a32aea38769399673be5b48e88b2c169b7ff73a3e939"
+  "exe": "https://github.com/snugtreee/macrolab/releases/download/v1.2/MacroLab.exe",
+  "sha256": "326730ed81ada3b3596d96ce57950f25d0c5f309e77f6d87327935c667998d74"
 }
