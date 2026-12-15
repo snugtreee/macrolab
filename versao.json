@@ -1,7 +1,7 @@
 {
-    "versao":  "1.3",
-    "novidades":  "Treino com IA: metas montadas pela IA a partir dos seus números, com barra de progresso, fases (Em treino → Consolidando → Dominada) e um treino fora da partida para cada meta. Botão \"Analisar com a IA\" nas partidas, revisão do motivo de cada morte, Treino de hoje com aviso para pausar depois de 2 derrotas, aba Aquecimento com 4 treinos em 3D (desvio, mira, kiting e farm) e aba Conquistas com emblemas.",
+    "versao":  "1.4",
+    "novidades":  "O MacroLab agora se chama Elouken (mascote e ícone novos). Aquecimento: Reação e Números novos, golpes em 3D no Desvio, Kiting e Farm com os controles do LoL (A, segurar o botão direito, ataque que continua no alvo), ataque mais rápido e inimigos mais lentos.",
     "link":  "https://github.com/snugtreee/macrolab/releases/latest",
-    "exe":  "https://github.com/snugtreee/macrolab/releases/download/v1.3/MacroLab.exe",
-    "sha256":  "5286675d9295ae41d92087d7a7788f0ab46b80e497832d1655900351f54a5dab"
+    "exe":  "https://github.com/snugtreee/macrolab/releases/download/v1.4/Elouken.exe",
+    "sha256":  "49e6cf647676fd502d5a2fc2d0217298cb1c413922cd3cfe56230a6f48aa7dc6"
 }
