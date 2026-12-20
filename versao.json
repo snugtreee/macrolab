@@ -1,7 +1,7 @@
 {
-    "versao":  "1.4",
-    "novidades":  "O MacroLab agora se chama Elouken (mascote e ícone novos). Aquecimento: Reação e Números novos, golpes em 3D no Desvio, Kiting e Farm com os controles do LoL (A, segurar o botão direito, ataque que continua no alvo), ataque mais rápido e inimigos mais lentos.",
-    "link":  "https://github.com/snugtreee/macrolab/releases/latest",
-    "exe":  "https://github.com/snugtreee/macrolab/releases/download/v1.4/Elouken.exe",
-    "sha256":  "49e6cf647676fd502d5a2fc2d0217298cb1c413922cd3cfe56230a6f48aa7dc6"
+  "versao": "1.5",
+  "novidades": "Ranking com atualização automática a cada 4 segundos enquanto aberto, recordes por dificuldade, desafios e evolução semanal. Conheça a Luma, sua coach. Explore o novo visual, metas, conquistas e análises detalhadas. Em Progresso, compare solo, duo e grupo e confirme as estimativas pelo histórico.",
+  "link": "https://github.com/snugtreee/macrolab/releases/latest",
+  "exe": "https://github.com/snugtreee/macrolab/releases/download/v1.5/Elouken.exe",
+  "sha256": "95a0e167330569e366519b3201690b125a70f3ac7a81eeed5f9487e21d675fe2"
 }
